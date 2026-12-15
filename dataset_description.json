@@ -1,0 +1,22 @@
+{
+  "Name": "Gamma and Beta Oscillatory Signatures of the Human Olfactory Bulb Encode Odor Valence and Sampling Strategy",
+  "BIDSVersion": "1.10.1",
+  "Version": "1.0.0",
+  "DatasetType": "raw",
+  "License": "CC-BY-4.0",
+  "Authors": [
+    "Shubin Li"
+  ],
+  "SourceDatasets": [
+    {
+      "DOI": "10.17632/8b2wc5sx2f.1",
+      "URL": "https://doi.org/10.17632/8b2wc5sx2f.1"
+    }
+  ],
+  "ReferencesAndLinks": [
+    "https://doi.org/10.1016/j.isci.2026.115126"
+  ],
+  "EthicsApprovals": [
+    "The study was conducted according to the Declaration of Helsinki at the Smell and Taste Clinic at the Department of Otolaryngology at the University Clinic Carl Gustav Carus Dresden (Germany) and approved by the local ethics board (EK-400082021_1)."
+  ]
+}

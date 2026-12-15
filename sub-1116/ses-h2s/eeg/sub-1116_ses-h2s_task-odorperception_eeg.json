@@ -1,0 +1,18 @@
+{
+  "TaskName": "odorperception",
+  "TaskDescription": "Olfactory stimulation using hydrogen sulfide (ses-h2s) or phenylethyl alcohol (ses-pea), with passive or active sampling as defined by the source.",
+  "SamplingFrequency": 512,
+  "PowerLineFrequency": 50,
+  "EEGReference": "n/a",
+  "EEGChannelCount": 64,
+  "MiscChannelCount": 7,
+  "TriggerChannelCount": 1,
+  "EOGChannelCount": 0,
+  "ECGChannelCount": 0,
+  "EMGChannelCount": 0,
+  "RecordingType": "continuous",
+  "RecordingDuration": 1034.0,
+  "SoftwareFilters": "n/a",
+  "HardwareFilters": "n/a",
+  "Manufacturer": "BioSemi"
+}

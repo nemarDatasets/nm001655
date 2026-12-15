@@ -1,0 +1,81 @@
+name	type	units	sampling_frequency	description	status
+A1	EEG	µV	512	Scalp EEG	good
+A2	EEG	µV	512	Scalp EEG	good
+A3	EEG	µV	512	Scalp EEG	good
+A4	EEG	µV	512	Scalp EEG	good
+A5	EEG	µV	512	Scalp EEG	good
+A6	EEG	µV	512	Scalp EEG	good
+A7	EEG	µV	512	Scalp EEG	good
+A8	EEG	µV	512	Scalp EEG	good
+A9	EEG	µV	512	Scalp EEG	good
+A10	EEG	µV	512	Scalp EEG	good
+A11	EEG	µV	512	Scalp EEG	good
+A12	EEG	µV	512	Scalp EEG	good
+A13	EEG	µV	512	Scalp EEG	good
+A14	EEG	µV	512	Scalp EEG	good
+A15	EEG	µV	512	Scalp EEG	good
+A16	EEG	µV	512	Scalp EEG	good
+A17	EEG	µV	512	Scalp EEG	good
+A18	EEG	µV	512	Scalp EEG	good
+A19	EEG	µV	512	Scalp EEG	good
+A20	EEG	µV	512	Scalp EEG	good
+A21	EEG	µV	512	Scalp EEG	good
+A22	EEG	µV	512	Scalp EEG	good
+A23	EEG	µV	512	Scalp EEG	good
+A24	EEG	µV	512	Scalp EEG	good
+A25	EEG	µV	512	Scalp EEG	good
+A26	EEG	µV	512	Scalp EEG	good
+A27	EEG	µV	512	Scalp EEG	good
+A28	EEG	µV	512	Scalp EEG	good
+A29	EEG	µV	512	Scalp EEG	good
+A30	EEG	µV	512	Scalp EEG	good
+A31	EEG	µV	512	Scalp EEG	good
+A32	EEG	µV	512	Scalp EEG	good
+B1	EEG	µV	512	Scalp EEG	good
+B2	EEG	µV	512	Scalp EEG	good
+B3	EEG	µV	512	Scalp EEG	good
+B4	EEG	µV	512	Scalp EEG	good
+B5	EEG	µV	512	Scalp EEG	good
+B6	EEG	µV	512	Scalp EEG	good
+B7	EEG	µV	512	Scalp EEG	good
+B8	EEG	µV	512	Scalp EEG	good
+B9	EEG	µV	512	Scalp EEG	good
+B10	EEG	µV	512	Scalp EEG	good
+B11	EEG	µV	512	Scalp EEG	good
+B12	EEG	µV	512	Scalp EEG	good
+B13	EEG	µV	512	Scalp EEG	good
+B14	EEG	µV	512	Scalp EEG	good
+B15	EEG	µV	512	Scalp EEG	good
+B16	EEG	µV	512	Scalp EEG	good
+B17	EEG	µV	512	Scalp EEG	good
+B18	EEG	µV	512	Scalp EEG	good
+B19	EEG	µV	512	Scalp EEG	good
+B20	EEG	µV	512	Scalp EEG	good
+B21	EEG	µV	512	Scalp EEG	good
+B22	EEG	µV	512	Scalp EEG	good
+B23	EEG	µV	512	Scalp EEG	good
+B24	EEG	µV	512	Scalp EEG	good
+B25	EEG	µV	512	Scalp EEG	good
+B26	EEG	µV	512	Scalp EEG	good
+B27	EEG	µV	512	Scalp EEG	good
+B28	EEG	µV	512	Scalp EEG	good
+B29	EEG	µV	512	Scalp EEG	good
+B30	EEG	µV	512	Scalp EEG	good
+B31	EEG	µV	512	Scalp EEG	good
+B32	EEG	µV	512	Scalp EEG	good
+EXG1	MISC	µV	512	External channel; specific sensor role is not mapped in the source documentation	good
+EXG2	MISC	µV	512	External channel; specific sensor role is not mapped in the source documentation	good
+EXG3	MISC	µV	512	External channel; specific sensor role is not mapped in the source documentation	good
+EXG4	MISC	µV	512	External channel; specific sensor role is not mapped in the source documentation	good
+EXG5	MISC	µV	512	External channel; specific sensor role is not mapped in the source documentation	good
+EXG6	MISC	µV	512	External channel; specific sensor role is not mapped in the source documentation	good
+EXG7	MISC	µV	512	External channel; specific sensor role is not mapped in the source documentation	good
+EXG8	MISC	µV	512	External channel; specific sensor role is not mapped in the source documentation	good
+GSR1	MISC	nS	512	External channel; specific sensor role is not mapped in the source documentation	good
+GSR2	MISC	nS	512	External channel; specific sensor role is not mapped in the source documentation	good
+Erg1	MISC	µV	512	External channel; specific sensor role is not mapped in the source documentation	good
+Erg2	MISC	µV	512	External channel; specific sensor role is not mapped in the source documentation	good
+Resp	MISC	µV	512	External channel; specific sensor role is not mapped in the source documentation	good
+Plet	MISC	µV	512	External channel; specific sensor role is not mapped in the source documentation	good
+Temp	MISC	n/a	512	External channel; specific sensor role is not mapped in the source documentation	good
+Status	TRIG	n/a	512	Digital status/trigger channel	good

@@ -1,0 +1,20 @@
+Raw EEG and external forehead electrophysiology during odor perception, covering all 63 deposited BDF recordings from 32 participants.
+
+# Gamma and Beta Oscillatory Signatures of the Human Olfactory Bulb Encode Odor Valence and Sampling Strategy
+
+Source: Gamma and Beta Oscillatory Signatures of the Human Olfactory Bulb Encode Odor Valence and Sampling Strategy. https://doi.org/10.17632/8b2wc5sx2f.1. CC-BY-4.0.
+Companion paper: https://doi.org/10.1016/j.isci.2026.115126. Its data availability statement names this exact dataset version.
+
+Scope: all 63 upstream BDF recordings are included. The source describes 32 participants and two odor sessions each, but deposits 63 rather than 64 recordings. The expected file 1114_h2s_label_event.bdf is not deposited; it has not been invented or reconstructed. All 32 people have at least one deposited recording. The eight non-recording files are omitted: electrode_layout.sfp, GammaBetaOsillations_ERPsensitivity_groupanalysis.m, GammaBetaOsillations_ERPsensitivity_PLV.m, GammaBetaOsillations_Odorvalence_Sampling_groupanalysis.m, GammaBetaOsillations_preprocessings_singletrialTFA.m, nmb_smooth_gauss.m, permutation_stat.m, readme.txt. Analysis software, its output, the source electrode layout and README are not included as native extras.
+
+Label key: task-odorperception denotes the olfactory experiment; ses-h2s means hydrogen sulfide, ses-pea means phenylethyl alcohol. Source prefixes 1001–1016 designate the passive sampling group and 1101–1116 the active sampling group, as stated in the source README. Filenames determine participant identity; no identity is inferred across unrelated experiments.
+
+The deposited files vary: 56 recordings contain 72 channels (64 scalp EEG, 7 external channels, Status); 6 contain 73 (64 scalp EEG, 8 external channels, Status); one contains 80 (64 scalp EEG, 8 external channels, 7 auxiliary channels, Status). The 80-channel source retains A1–A32 and B1–B32 electrode names; others use scalp labels. These source labels are preserved. The paper describes four forehead EBG electrodes but does not map the external file channels to individual sensor roles. All external and auxiliary channels are retained as MISC with source-native labels and units; no channels are dropped to force agreement with the paper. Acquisition and deposited sampling rates are 512 Hz. Analog units come from BDF physical-unit fields: scalp and external channels use microvolts; the two GSR channels use nS; Temp has units n/a. The digital Status channel has units n/a. The acquisition reference configuration is not specified in the source record and is recorded as n/a.
+
+The source labels these files raw. The paper's subsequent filtering, ICA, epoching and re-referencing describe analysis and are not applied during this conversion. Signal payload bytes are copied unchanged; only patient, recording-identification and acquisition-date fields in the fixed header are replaced. The fixed 1985-01-01 midnight value is an anonymization sentinel, not an acquisition date. Header-measured duration totals 16.163888889 hours.
+
+Events retain the lower 16-bit BioSemi status words. The source preprocessing script selects status value 32768 as trial onset; this is labeled odor_onset. Other codes remain uninterpreted. The original Status channel is retained in full. There are 5068 exported events.
+
+Ethics approval (verbatim from the companion paper): The study was conducted according to the Declaration of Helsinki at the Smell and Taste Clinic at the Department of Otolaryngology at the University Clinic Carl Gustav Carus Dresden (Germany) and approved by the local ethics board (EK-400082021_1).
+
+Participant metadata contain only labels. No participant speech, personal information files, figures, private links or crosswalks are distributed.

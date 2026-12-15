@@ -1,0 +1,15 @@
+{
+  "trial_type": {
+    "Description": "Source-defined trigger semantics where available",
+    "Levels": {
+      "odor_onset": "Status code 32768 selected by the deposited preprocessing script as trial onset",
+      "upstream_code": "Other source status word; meaning not documented upstream"
+    }
+  },
+  "value": {
+    "Description": "Lower 16 bits of the original BioSemi Status channel; device-state upper bits are not event codes"
+  },
+  "sample": {
+    "Description": "Zero-based sample index in the recording"
+  }
+}
