@@ -46,7 +46,7 @@
     ".md",
     ".tsv"
   ],
-  "description": "Raw EEG and external forehead electrophysiology recorded from 32 participants during odor perception, with two sessions each (hydrogen sulfide and phenylethyl alcohol). Participants were split into passive and active sampling groups. The recordings accompany a study of gamma and beta oscillatory signatures of the human olfactory bulb that encode odor valence and sampling strategy. The dataset contains 63 BioSemi BDF recordings, with status-channel events including odor onset.",
+  "description": "Raw EEG and external forehead electrophysiology during odor perception: all 63 deposited BioSemi BDF recordings from 32 participants. The study used hydrogen sulfide and phenylethyl alcohol sessions with passive or active sampling; one expected session is absent upstream and is documented in README. Source analysis scripts and support files are omitted. The recordings accompany a study of gamma and beta oscillatory signatures of the human olfactory bulb.",
   "methods_description": "BioSemi BDF recordings were acquired at 512 Hz with 64 scalp EEG channels plus external forehead and auxiliary channels (including GSR and temperature) and a digital Status channel. Participants performed an odor perception task with hydrogen sulfide and phenylethyl alcohol in separate sessions, using either passive or active sampling. Signal data are unchanged from the source deposit, and event onsets come from the Status channel.",
   "keywords": [
     {
