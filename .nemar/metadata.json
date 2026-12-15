@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Gamma and Beta Oscillatory Signatures of the Human Olfactory Bulb Encode Odor Valence and Sampling Strategy",
-  "description": "Raw EEG and external forehead electrophysiology recorded during odor perception from 32 participants, covering 63 BioSemi BDF recordings. Participants were exposed to two odorants, hydrogen sulfide and phenylethyl alcohol, in separate sessions under passive or active sampling conditions. The data support analysis of gamma and beta oscillatory signatures of the human olfactory bulb related to odor valence and sampling strategy.",
-  "methods_description": "BioSemi recordings at 512 Hz with 64 scalp EEG channels plus external forehead and auxiliary channels (retained as MISC) and a Status trigger channel. Participants completed two odor sessions (hydrogen sulfide and phenylethyl alcohol) in either a passive or active sampling group. Events derive from the lower 16-bit status words, with value 32768 labeled as odor onset.",
+  "description": "Raw EEG and external forehead electrophysiology recorded during odor perception in 32 participants, who each completed sessions with hydrogen sulfide and phenylethyl alcohol. The dataset contains 63 BioSemi BDF recordings, with 64 scalp EEG channels plus external and auxiliary channels, sampled at 512 Hz. Odor onset events were derived from the Status channel. The data support study of gamma and beta oscillatory signatures of the human olfactory bulb related to odor valence and sampling strategy (passive vs. active sampling).",
+  "methods_description": "Participants were recorded with a BioSemi system (64 scalp EEG channels, external forehead electrodes, GSR and temperature channels, and a Status trigger channel) at 512 Hz during odor perception. Hydrogen sulfide and phenylethyl alcohol sessions were run in passive and active sampling groups. Signal data were kept unchanged from the source BDF files, and the Status channel was retained in full with odor onset events labeled.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -19,7 +19,10 @@
       "term": "olfactory bulb"
     },
     {
-      "term": "odor valence"
+      "term": "Smell",
+      "subject_scheme": "MeSH",
+      "scheme_uri": "https://id.nlm.nih.gov/mesh/",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D012903"
     },
     {
       "term": "gamma oscillations"
@@ -28,13 +31,10 @@
       "term": "beta oscillations"
     },
     {
-      "term": "sniffing"
+      "term": "odor valence"
     },
     {
-      "term": "Smell",
-      "subject_scheme": "MeSH",
-      "scheme_uri": "https://id.nlm.nih.gov/mesh/",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D012903"
+      "term": "sniffing"
     }
   ],
   "related_identifiers": [
@@ -75,5 +75,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "5236f8b861ad802e16af20f356ae529a2ec61522739a963ed9c15d8ec2f4e5e6"
+  "source_hash": "18a87a2c526c80cb7dbe64420566b1b85de027603379527a5809d4ce9c1c4290"
 }
