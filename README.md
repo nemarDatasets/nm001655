@@ -1,3 +1,5 @@
+[![DOI](https://img.shields.io/badge/DOI-10.82901%2Fnemar.nm001655-blue)](https://doi.org/10.82901/nemar.nm001655)
+
 Raw EEG and external forehead electrophysiology during odor perception, covering all 63 deposited BDF recordings from 32 participants.
 
 # Gamma and Beta Oscillatory Signatures of the Human Olfactory Bulb Encode Odor Valence and Sampling Strategy
