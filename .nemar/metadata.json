@@ -1,11 +1,42 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
+  "title": "Gamma and Beta Oscillatory Signatures of the Human Olfactory Bulb Encode Odor Valence and Sampling Strategy",
+  "description": "Raw EEG and external forehead electrophysiology recorded during odor perception from 32 participants, covering 63 BioSemi BDF recordings. Participants were exposed to two odorants, hydrogen sulfide and phenylethyl alcohol, in separate sessions under passive or active sampling conditions. The data support analysis of gamma and beta oscillatory signatures of the human olfactory bulb related to odor valence and sampling strategy.",
+  "methods_description": "BioSemi recordings at 512 Hz with 64 scalp EEG channels plus external forehead and auxiliary channels (retained as MISC) and a Status trigger channel. Participants completed two odor sessions (hydrogen sulfide and phenylethyl alcohol) in either a passive or active sampling group. Events derive from the lower 16-bit status words, with value 32768 labeled as odor onset.",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
   "authors": {
     "Shubin Li": {
       "orcid": "0000-0002-4551-9995"
     }
   },
+  "keywords": [
+    {
+      "term": "EEG"
+    },
+    {
+      "term": "olfactory bulb"
+    },
+    {
+      "term": "odor valence"
+    },
+    {
+      "term": "gamma oscillations"
+    },
+    {
+      "term": "beta oscillations"
+    },
+    {
+      "term": "sniffing"
+    },
+    {
+      "term": "Smell",
+      "subject_scheme": "MeSH",
+      "scheme_uri": "https://id.nlm.nih.gov/mesh/",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D012903"
+    }
+  ],
   "related_identifiers": [
     {
       "identifier": "10.17632/8b2wc5sx2f.1",
@@ -28,14 +59,11 @@
       "relation_type": "IsDescribedBy"
     }
   ],
-  "title": "Gamma and Beta Oscillatory Signatures of the Human Olfactory Bulb Encode Odor Valence and Sampling Strategy",
-  "license": "CC-BY-4.0",
-  "dataset_type": "raw",
   "resource_type_general": "Dataset",
+  "resource_type_specific": "EEG Dataset",
   "modalities": [
     "eeg"
   ],
-  "resource_type_specific": "EEG Dataset",
   "sizes": [
     "6.01 GB (64 files)"
   ],
@@ -44,35 +72,8 @@
     ".html",
     ".json",
     ".md",
-    ".tsv"
+    ".tsv",
+    ".yml"
   ],
-  "description": "Raw EEG and external forehead electrophysiology during odor perception: all 63 deposited BioSemi BDF recordings from 32 participants. The study used hydrogen sulfide and phenylethyl alcohol sessions with passive or active sampling; one expected session is absent upstream and is documented in README. Source analysis scripts and support files are omitted. The recordings accompany a study of gamma and beta oscillatory signatures of the human olfactory bulb.",
-  "methods_description": "BioSemi BDF recordings were acquired at 512 Hz with 64 scalp EEG channels plus external forehead and auxiliary channels (including GSR and temperature) and a digital Status channel. Participants performed an odor perception task with hydrogen sulfide and phenylethyl alcohol in separate sessions, using either passive or active sampling. Signal data are unchanged from the source deposit, and event onsets come from the Status channel.",
-  "keywords": [
-    {
-      "term": "EEG"
-    },
-    {
-      "term": "olfactory bulb"
-    },
-    {
-      "term": "Smell",
-      "subject_scheme": "MeSH",
-      "scheme_uri": "https://id.nlm.nih.gov/mesh/",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D012903"
-    },
-    {
-      "term": "odor valence"
-    },
-    {
-      "term": "gamma oscillations"
-    },
-    {
-      "term": "beta oscillations"
-    },
-    {
-      "term": "sniffing"
-    }
-  ],
-  "source_hash": "b3232eda2244994287a80efa809b40f8a12609ca0709939aec6121d0d391e138"
+  "source_hash": "5236f8b861ad802e16af20f356ae529a2ec61522739a963ed9c15d8ec2f4e5e6"
 }
